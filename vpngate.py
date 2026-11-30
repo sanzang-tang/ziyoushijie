@@ -51,27 +51,45 @@ DEFAULT_VPNGATE_API = "http://www.vpngate.net/api/iphone/"
 DEFAULT_VPNGATE_MIRROR = (
     "https://raw.githubusercontent.com/fdciabdul/Vpngate-Scraper-API/main/json/data.json"
 )
-DEFAULT_OPTIMAL_API = "https://bestcf.pages.dev/uouin/all.txt?ips=10&port=443,https://bestcf.pages.dev/wetest/ipv4.txt?ips=10&port=443,https://bestcf.pages.dev/domain/all.txt?ips=10&port=443"
+DEFAULT_OPTIMAL_API = ""
 
 # 占位符检测：命中任意一个就认为用户还没配置
 PLACEHOLDER_MARKERS = ("你的", "YOUR_", "YOUR-", "example.com", "yourdomain")
 
 # 静态优选域名池（可用 EDGE_HOSTS 整体覆盖）
 DEFAULT_EDGE_HOSTS = [
-    "saas.sin.fan:443",
-    "www.mfyx.cn:443",
-    "cf.nyanya.moe:443",
-    "cf.877774.xyz:443",
+    "mfa.gov.ua:443",
+    "versantstore.pearson.com:443",
+    "www.wto.org:443",
+    "53.fs1.hubspotusercontent-na1.net:443",
+    "staticdelivery.nexusmods.com:443",
+    "linear.app:443",
+    "www.sage.com:443",
+    "dianomi.com:443",
+    "www.gov.il:443",
+    "www.deepl.com:443",
+    "www.zendesk.com:443",
+    "www.broadcom.com:443",
+    "www.carousell.sg:443",
+    "www.vmware.com:443",
+    "www.leics.police.uk:443",
+    "www.akasantech.com:443",
+    "egov.uscis.gov:443",
+    "www.crazygames.fr:443",
+    "www.giannidelprete.it:443",
+    "www.dentoncounty.gov:443",
+    "m.iyf.tv:443",
+    "store.ubi.com:443",
+    "uspto.gov:443",
+    "api.gzcrtw.com:443",
+    "stores.staples.com:443",
     "cdn.204910.best:443",
-    "cdn.ctn32.us.kg:443",
-    "p.etime.vip:443",
-    "cmcc.vvvv.ee:443",
-    "cfsaas.080112.xyz:443",
-    "cdn.aneko.ink:443",
-    "hk.cf.3666888.xyz:443",
-    "best.hzample.kdns.fr:443",
-    "ctsg.cfyx.aliyun.20237737.xyz:443",
-    "china-unicom.cname.cloudflare.468123.xyz:443",
+    "eii.at:443",
+    "kickstarter.com:443",
+    "jellyfin.roddy.eu.cc:443",
+    "cf.3666888.xyz:443",
+    "bbs.alipansou.com:443",
+    "cf.xreak.top:443",
 ]
 
 DATA_CENTER_ORG_KEYWORDS = [
