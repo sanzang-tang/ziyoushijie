@@ -58,38 +58,7 @@ PLACEHOLDER_MARKERS = ("你的", "YOUR_", "YOUR-", "example.com", "yourdomain")
 
 # 静态优选域名池（可用 EDGE_HOSTS 整体覆盖）
 DEFAULT_EDGE_HOSTS = [
-    "mfa.gov.ua:443",
-    "versantstore.pearson.com:443",
-    "www.wto.org:443",
-    "53.fs1.hubspotusercontent-na1.net:443",
-    "staticdelivery.nexusmods.com:443",
-    "linear.app:443",
-    "www.sage.com:443",
-    "dianomi.com:443",
-    "www.gov.il:443",
-    "www.deepl.com:443",
-    "www.zendesk.com:443",
-    "www.broadcom.com:443",
-    "www.carousell.sg:443",
-    "www.vmware.com:443",
-    "www.leics.police.uk:443",
-    "www.akasantech.com:443",
-    "egov.uscis.gov:443",
-    "www.crazygames.fr:443",
-    "www.giannidelprete.it:443",
-    "www.dentoncounty.gov:443",
-    "m.iyf.tv:443",
-    "store.ubi.com:443",
-    "uspto.gov:443",
-    "api.gzcrtw.com:443",
-    "stores.staples.com:443",
-    "cdn.204910.best:443",
-    "eii.at:443",
-    "kickstarter.com:443",
-    "jellyfin.roddy.eu.cc:443",
-    "cf.3666888.xyz:443",
-    "bbs.alipansou.com:443",
-    "cf.xreak.top:443",
+
 ]
 
 DATA_CENTER_ORG_KEYWORDS = [
